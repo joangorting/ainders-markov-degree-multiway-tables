@@ -1,0 +1,14 @@
+det3 0 count 1691874
+det3 1 count 527121
+det3 2 count 1080
+8-row first block: upper bound 4 from single product
+witness 5 masks 8722704 5293248 10
+witness 6 masks 8722704 17965728 10
+split 7 7 2 orbits 3 pattern pairs 323 max 6
+witness 7 masks 69779585 42082370 532
+split 7 6 3 orbits 10 pattern pairs 12882 max 7
+witness 8 masks 69779588 67117578 5137
+split 7 5 4 orbits 34 pattern pairs 191154 max 8
+split 6 6 4 orbits 34 pattern pairs 1155777 max 8
+split 6 5 5 orbits 105 pattern pairs 23986088 max 8
+max determinant 8

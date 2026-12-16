@@ -1,0 +1,292 @@
+GammaCompatibility.fixed_alphabets :
+  (∀ (q : ℕ), 2 ≤ q → (fun k => Real.logb 2 ↑(GammaQ.minDegCap q k)) =Θ[Filter.atTop] fun k => ↑k * ↑(q - 1) ^ k) ∧
+    (∀ (n : ℕ), 0 < n → GammaQ.minDegCap 2 (n + 1) = 2 ^ n) ∧
+      (∀ (k : ℕ),
+          33 ≤ k →
+            3 / 10600 ≤ Real.logb 2 ↑(GammaQ.minDegCap 3 k) / (↑k * 2 ^ k) ∧
+              Real.logb 2 ↑(GammaQ.minDegCap 3 k) / (↑k * 2 ^ k) ≤ Real.logb 2 (4 / 3) / 4 + Real.logb 2 6 / 2 ^ k) ∧
+        1 / 1758 ≤ Filter.liminf (fun k => Real.logb 2 ↑(GammaQ.minDegCap 3 k) / (↑k * 2 ^ k)) Filter.atTop
+'GammaCompatibility.fixed_alphabets' depends on axioms: [propext, Classical.choice, Quot.sound]
+GammaCompatibility.degree_ternary (m : ℕ) (hm : 0 < m) : GammaQ.minDegCap 3 m = Fiber75.minDegCap m
+'GammaCompatibility.degree_ternary' depends on axioms: [propext, Classical.choice, Quot.sound]
+GammaCompatibility.basis_ternary (n : ℕ) (M : Finset (GammaQ.Table 3 (n + 1))) : GammaQ.basis M ↔ Spec79.basis M
+'GammaCompatibility.basis_ternary' depends on axioms: [propext, Classical.choice, Quot.sound]
+GammaCompatibility.caps_ternary (n B : ℕ) : GammaQ.admits 3 (n + 1) B ↔ Spec79.admits n B
+'GammaCompatibility.caps_ternary' depends on axioms: [propext, Classical.choice, Quot.sound]
+GammaCompatibility.certificate_seven : 1 / 99 ≤ Gamma.Dense.protectedConstant
+'GammaCompatibility.certificate_seven' depends on axioms: [propext, Classical.choice, Quot.sound]
+GammaCompatibility.pointwise_seven (k : ℕ) (hk : 33 ≤ k) : 1 / 322 ≤ Real.logb 2 ↑(GammaQ.minDegCap 3 k) / (↑k * 2 ^ k)
+'GammaCompatibility.pointwise_seven' depends on axioms: [propext, Classical.choice, Quot.sound]
+GammaCompatibility.liminf_seven :
+  1 / 198 ≤ Filter.liminf (fun k => Real.logb 2 ↑(GammaQ.minDegCap 3 k) / (↑k * 2 ^ k)) Filter.atTop
+'GammaCompatibility.liminf_seven' depends on axioms: [propext, Classical.choice, Quot.sound]
+GammaCompatibility.matrix_seven :
+  1 / 99 ≤ Filter.liminf (fun k => Real.logb 2 (GammaCorollaries.chi_cube k) / (↑k * 2 ^ k)) Filter.atTop ∧
+    1 / 99 ≤ Filter.liminf (fun k => Real.logb 2 (GammaCorollaries.kappaW_star k) / (↑k * 2 ^ k)) Filter.atTop
+'GammaCompatibility.matrix_seven' depends on axioms: [propext, Classical.choice, Quot.sound]
+Gamma.Dense.Seven.witness : Gamma.Dense.Seed 7 5 4251286
+'Gamma.Dense.Seven.witness' depends on axioms: [propext, Classical.choice, Quot.sound]
+Gamma.Dense.SevenBounds.middle (s : Gamma.Dense.Seed 7 5 4251286) : Gamma.Dense.Seed 17 9 (4251286 ^ 1152)
+'Gamma.Dense.SevenBounds.middle' depends on axioms: [propext, Classical.choice, Quot.sound]
+Gamma.Dense.SevenBounds.rate363 (s : Gamma.Dense.Seed 7 5 4251286) : 1 / 99 ≤ Gamma.Dense.adjustedRate 363
+'Gamma.Dense.SevenBounds.rate363' depends on axioms: [propext, Classical.choice, Quot.sound]
+Gamma.Dense.SevenBounds.lower (s : Gamma.Dense.Seed 7 5 4251286) : 1 / 99 ≤ Gamma.Dense.protectedConstant
+'Gamma.Dense.SevenBounds.lower' depends on axioms: [propext, Classical.choice, Quot.sound]
+Gamma.Dense.SevenBounds.pointwise (s : Gamma.Dense.Seed 7 5 4251286) (m : ℕ) (hm : 33 ≤ m) :
+  1 / 322 ≤ Real.logb 2 ↑(Fiber75.minDegCap m) / (↑m * 2 ^ m)
+'Gamma.Dense.SevenBounds.pointwise' depends on axioms: [propext, Classical.choice, Quot.sound]
+Gamma.Dense.SevenBounds.asymptotic (s : Gamma.Dense.Seed 7 5 4251286) :
+  1 / 198 ≤ Filter.liminf (fun k => Real.logb 2 ↑(Fiber75.minDegCap k) / (↑k * 2 ^ k)) Filter.atTop
+'Gamma.Dense.SevenBounds.asymptotic' depends on axioms: [propext, Classical.choice, Quot.sound]
+GammaQ.minDegCap_q_lower_all (q : ℕ) (hq : 3 ≤ q) (m : ℕ) (hm : 33 ≤ m) :
+  1 / (425 * ↑(q - 1) ^ 11) ≤ Real.logb 2 ↑(GammaQ.minDegCap q m) / (↑m * ↑(q - 1) ^ m)
+'GammaQ.minDegCap_q_lower_all' depends on axioms: [propext, Classical.choice, Quot.sound]
+GammaQ.direct_basis_q (q : ℕ) (hq : 3 ≤ q) (m : ℕ) (hm : 33 ≤ m) (M : Finset (GammaQ.Table q m)) (hM : GammaQ.basis M) :
+  ∃ z ∈ M, z ≠ 0 ∧ GammaQ.kerZ z ∧ 1 / (425 * ↑(q - 1) ^ 11) ≤ Real.logb 2 ↑(GammaQ.degree z) / (↑m * ↑(q - 1) ^ m)
+'GammaQ.direct_basis_q' depends on axioms: [propext, Classical.choice, Quot.sound]
+GammaQ.minDegCap_q_upper (q : ℕ) (hq : 3 ≤ q) :
+  (fun m => Real.logb 2 ↑(GammaQ.minDegCap q m)) =O[Filter.atTop] fun m => ↑m * ↑(q - 1) ^ m
+'GammaQ.minDegCap_q_upper' depends on axioms: [propext, Classical.choice, Quot.sound]
+GammaQ.minDegCap_q_theta (q : ℕ) (hq : 3 ≤ q) :
+  (fun m => Real.logb 2 ↑(GammaQ.minDegCap q m)) =Θ[Filter.atTop] fun m => ↑m * ↑(q - 1) ^ m
+'GammaQ.minDegCap_q_theta' depends on axioms: [propext, Classical.choice, Quot.sound]
+GammaQ.degree_growth (q : ℕ) (hq : 3 ≤ q) (m : ℕ) (hm : 33 ≤ m) :
+  ∃ e, 2 ^ e ≤ GammaQ.minDegCap q m ∧ m * (q - 1) ^ m ≤ 425 * (q - 1) ^ 11 * e
+'GammaQ.degree_growth' depends on axioms: [propext, Classical.choice, Quot.sound]
+GammaQ.minDegCap_q_lower (q : ℕ) (hq : 4 ≤ q) (m : ℕ) (hm : 33 ≤ m) :
+  1 / (425 * ↑(q - 1) ^ 11) ≤ Real.logb 2 ↑(GammaQ.minDegCap q m) / (↑m * ↑(q - 1) ^ m)
+'GammaQ.minDegCap_q_lower' depends on axioms: [propext, Classical.choice, Quot.sound]
+GammaQ.log_lower_of_cap (q : ℕ) (hq : 3 ≤ q) (m : ℕ) (hm : 33 ≤ m) {D : ℕ} (cap : GammaQ.minDegCap q m ≤ D) :
+  1 / (425 * ↑(q - 1) ^ 11) ≤ Real.logb 2 ↑D / (↑m * ↑(q - 1) ^ m)
+'GammaQ.log_lower_of_cap' depends on axioms: [propext, Classical.choice, Quot.sound]
+GammaQ.reference (q n B : ℕ) : GammaQ.minDegCap q n ≤ B ↔ GammaQ.admits q n B
+'GammaQ.reference' depends on axioms: [propext, Classical.choice, Quot.sound]
+GammaQ.basis_iff {n q : ℕ} [NeZero q] (M : Finset (GammaQ.Table q (n + 1))) :
+  GammaQ.basis M ↔ (∀ z ∈ M, z ≠ 0 ∧ GammaQ.margin z = 0) ∧ GammaQ.joins M
+'GammaQ.basis_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+GammaQ.exists_deg_cap (q n : ℕ) : ∃ B, GammaQ.admits q n B
+'GammaQ.exists_deg_cap' depends on axioms: [propext, Classical.choice, Quot.sound]
+GammaQ.six_pairs : GammaQ.Seed 3 12 7 (-262144)
+'GammaQ.six_pairs' depends on axioms: [propext, Classical.choice, Quot.sound]
+GammaQ.four_thirteen : 8 ^ 18 ≤ GammaQ.minDegCap 4 13
+'GammaQ.four_thirteen' depends on axioms: [propext, Classical.choice, Quot.sound]
+GammaQ.review_bound : 2998124568 ≤ GammaQ.minDegCap 4 13
+'GammaQ.review_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+GammaQ.degree_bound (b n : ℕ) [NeZero b] (hn : 0 < n) :
+  GammaQ.minDegCap (b + 1) n ≤ b ^ n * (b + 1) ^ n * GammaQ.Delta b n / 2
+'GammaQ.degree_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+GammaQ.hadamard_sq (b n : ℕ) [NeZero b] : GammaQ.Delta b n ^ 2 ≤ (b ^ n) ^ b ^ n
+'GammaQ.hadamard_sq' depends on axioms: [propext, Classical.choice, Quot.sound]
+GammaQ.hadamard (b n : ℕ) [NeZero b] : ↑(GammaQ.Delta b n) ≤ (↑b ^ n) ^ (↑b ^ n / 2)
+'GammaQ.hadamard' depends on axioms: [propext, Classical.choice, Quot.sound]
+GammaQ.log_upper (b n : ℕ) [NeZero b] (hn : 0 < n) :
+  Real.logb 2 ↑(GammaQ.minDegCap (b + 1) n) ≤ (2 * Real.logb 2 ↑b + Real.logb 2 ↑(b + 1)) * (↑n * ↑b ^ n)
+'GammaQ.log_upper' depends on axioms: [propext, Classical.choice, Quot.sound]
+GammaQ.upper_order (b : ℕ) [NeZero b] :
+  (fun n => Real.logb 2 ↑(GammaQ.minDegCap (b + 1) n)) =O[Filter.atTop] fun n => ↑n * ↑b ^ n
+'GammaQ.upper_order' depends on axioms: [propext, Classical.choice, Quot.sound]
+GammaQ.exact_chain {B u r n : ℕ} [NeZero B] {U : GammaQ.Q B u} {T : GammaQ.Q B r} (hb : 2 ≤ B) {U' : GammaQ.Q B u}
+  {T' : GammaQ.Q B r} (edge : GammaQ.Edge 0 U) (hu : GammaQ.Trail {x | x ≠ 0} U U' (B ^ u - 1))
+  (ht : GammaQ.Trail {x | x ≠ 0} T T' (B ^ r - 1)) (hn : 0 < n) (H : ℚ) (nz : H ≠ 0) (d : ℕ) :
+  ∃ R v,
+    GammaQ.Ports v H ∧
+      GammaQ.Circuit v (GammaQ.plain U T 0 0) H ∧
+        v (GammaQ.plain U T 0 0) = 1 ∧
+          v (GammaQ.plain U T 0 1) = GammaQ.level B u r d n H n ∧
+            (∀ (z : GammaQ.Layer B u r d n), v z ≠ 0 ↔ GammaQ.Occupied U T R z) ∧
+              ∀ (z : GammaQ.Layer B u r d n),
+                GammaQ.Occupied U T R z → Relation.ReflTransGen (GammaQ.ChainStep v) (GammaQ.plain U T 0 0) z
+'GammaQ.exact_chain' depends on axioms: [propext, Classical.choice, Quot.sound]
+GammaQ.box_transfer {B k H : ℕ} [NeZero B] {A : Type} [GammaQ.Box A B] [Fintype A]
+  (dim : Fintype.card (GammaQ.Ix A) = k) (hk : 0 < k) (v : A → ℚ) (a b : A) (ha : v a = 1) (hb : |v b| = ↑H)
+  (rig : GammaQ.Rigid v a) : H ≤ GammaQ.minDegCap (B + 1) (k + 1)
+'GammaQ.box_transfer' depends on axioms: [propext, Classical.choice, Quot.sound]
+GammaQ.dense {B : ℕ} [NeZero B] (hb : 2 ≤ B) (j s e r n d k t : ℕ) (seed : GammaQ.Witness B j s e) (hr : 0 < r)
+  (hn : 0 < n) (hd : 0 < d) (hj : r + 6 < j) (hs : r + 6 ≤ s) (hk : k = r + d + n * j) (ht : t ≤ 1 + n * (r + 5)) :
+  GammaQ.Witness B k t (e * ReviewQ.count B j r n d)
+'GammaQ.dense' depends on axioms: [propext, Classical.choice, Quot.sound]
+GammaQ.uniform_witness {B : ℕ} [NeZero B] (hb : 2 ≤ B) (k : ℕ) (hk : 32 ≤ k) :
+  ∃ e, GammaQ.Witness B k (ReviewQ.face k) e ∧ (k + 1) * B ^ (k + 1) ≤ 425 * B ^ 11 * (3 * e)
+'GammaQ.uniform_witness' depends on axioms: [propext, Classical.choice, Quot.sound]
+Blind.D_eq {q n : ℕ} [NeZero q] : Blind.D q n = GammaQ.minDegCap q (n + 1)
+'Blind.D_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+Blind.theta (q : ℕ) (hq : 3 ≤ q) :
+  (fun n => Real.logb 2 ↑(Blind.D q n)) =Θ[Filter.atTop] fun n => (↑n + 1) * (↑q - 1) ^ (n + 1)
+'Blind.theta' depends on axioms: [propext, Classical.choice, Quot.sound]
+Blind.binary (n : ℕ) (hn : 0 < n) : GammaQ.minDegCap 2 (n + 1) = 2 ^ n
+'Blind.binary' depends on axioms: [propext, Classical.choice, Quot.sound]
+Blind.ternary_cube : 6 ≤ GammaQ.minDegCap 3 3
+'Blind.ternary_cube' depends on axioms: [propext, Classical.choice, Quot.sound]
+Blind.theta_two : (fun m => Real.logb 2 ↑(GammaQ.minDegCap 2 m)) =Θ[Filter.atTop] fun m => ↑m * ↑(2 - 1) ^ m
+'Blind.theta_two' depends on axioms: [propext, Classical.choice, Quot.sound]
+Blind.theta_ge_two (q : ℕ) (hq : 2 ≤ q) :
+  (fun m => Real.logb 2 ↑(GammaQ.minDegCap q m)) =Θ[Filter.atTop] fun m => ↑m * ↑(q - 1) ^ m
+'Blind.theta_ge_two' depends on axioms: [propext, Classical.choice, Quot.sound]
+GammaCorollaries.seed_inverse {k s H : ℕ} (seed : Gamma.Dense.Seed k s H) :
+  ∃ M a b, GammaCorollaries.IsSubcubeMatrix M ∧ Matrix.det M ≠ 0 ∧ |M⁻¹ a b| = ↑H
+'GammaCorollaries.seed_inverse' depends on axioms: [propext, Classical.choice, Quot.sound]
+GammaCorollaries.chi_attained (k : ℕ) : GammaCorollaries.chi_cube k ∈ GammaCorollaries.entries k
+'GammaCorollaries.chi_attained' depends on axioms: [propext, Classical.choice, Quot.sound]
+GammaCorollaries.chi_attained_rat (k : ℕ) :
+  ∃ M a b, GammaCorollaries.IsSubcubeMatrix M ∧ Matrix.det M ≠ 0 ∧ GammaCorollaries.chi_cube k = |↑(M⁻¹ a b)|
+'GammaCorollaries.chi_attained_rat' depends on axioms: [propext, Classical.choice, Quot.sound]
+GammaCorollaries.kappaW_eq_chi_cube (k : ℕ) : GammaCorollaries.kappaW k = GammaCorollaries.chi_cube k
+'GammaCorollaries.kappaW_eq_chi_cube' depends on axioms: [propext, Classical.choice, Quot.sound]
+GammaCorollaries.kappaW_star_eq_kappaW (k : ℕ) : GammaCorollaries.kappaW_star k = GammaCorollaries.kappaW k
+'GammaCorollaries.kappaW_star_eq_kappaW' depends on axioms: [propext, Classical.choice, Quot.sound]
+GammaCorollaries.kappaW_star_eq_chi_cube (k : ℕ) : GammaCorollaries.kappaW_star k = GammaCorollaries.chi_cube k
+'GammaCorollaries.kappaW_star_eq_chi_cube' depends on axioms: [propext, Classical.choice, Quot.sound]
+GammaCorollaries.chi_cube_log_bounds (k : ℕ) (hk : 32 ≤ k) :
+  3 * (↑k + 10) * 2 ^ k / 5300 ≤ Real.logb 2 (GammaCorollaries.chi_cube k) ∧
+    Real.logb 2 (GammaCorollaries.chi_cube k) ≤ Real.logb 2 (4 / 3) / 4 * ↑k * 2 ^ k
+'GammaCorollaries.chi_cube_log_bounds' depends on axioms: [propext, Classical.choice, Quot.sound]
+GammaCorollaries.chi_cube_interval (k : ℕ) (hk : 32 ≤ k) :
+  3 / 5300 ≤ Real.logb 2 (GammaCorollaries.chi_cube k) / (↑k * 2 ^ k) ∧
+    Real.logb 2 (GammaCorollaries.chi_cube k) / (↑k * 2 ^ k) ≤ Real.logb 2 (4 / 3) / 4
+'GammaCorollaries.chi_cube_interval' depends on axioms: [propext, Classical.choice, Quot.sound]
+GammaCorollaries.chi_cube_theta :
+  (fun k => Real.logb 2 (GammaCorollaries.chi_cube k)) =Θ[Filter.atTop] fun k => ↑k * 2 ^ k
+'GammaCorollaries.chi_cube_theta' depends on axioms: [propext, Classical.choice, Quot.sound]
+GammaCorollaries.kappaW_star_log_bounds (k : ℕ) (hk : 32 ≤ k) :
+  3 * (↑k + 10) * 2 ^ k / 5300 ≤ Real.logb 2 (GammaCorollaries.kappaW_star k) ∧
+    Real.logb 2 (GammaCorollaries.kappaW_star k) ≤ Real.logb 2 (4 / 3) / 4 * ↑k * 2 ^ k
+'GammaCorollaries.kappaW_star_log_bounds' depends on axioms: [propext, Classical.choice, Quot.sound]
+GammaCorollaries.kappaW_star_interval (k : ℕ) (hk : 32 ≤ k) :
+  3 / 5300 ≤ Real.logb 2 (GammaCorollaries.kappaW_star k) / (↑k * 2 ^ k) ∧
+    Real.logb 2 (GammaCorollaries.kappaW_star k) / (↑k * 2 ^ k) ≤ Real.logb 2 (4 / 3) / 4
+'GammaCorollaries.kappaW_star_interval' depends on axioms: [propext, Classical.choice, Quot.sound]
+GammaCorollaries.kappaW_star_theta :
+  (fun k => Real.logb 2 (GammaCorollaries.kappaW_star k)) =Θ[Filter.atTop] fun k => ↑k * 2 ^ k
+'GammaCorollaries.kappaW_star_theta' depends on axioms: [propext, Classical.choice, Quot.sound]
+Gamma.Dense.step (j r d n H : ℕ) (hr : 0 < r) (hd : 0 < d) (hn : 0 < n) (hj : r + 3 < j)
+  (seed : Gamma.Dense.Seed j (r + 3) H) :
+  Gamma.Dense.Seed (r + d + n * j) (1 + n * (r + 2)) (H ^ Gamma.Dense.count j r n d)
+'Gamma.Dense.step' depends on axioms: [propext, Classical.choice, Quot.sound]
+Gamma.Dense.Seed.force {k s H : ℕ} (h : Gamma.Dense.Seed k s H) (hk : 0 < k) (D : ℕ → ℕ) (hD : Spec79.Reference D) :
+  H ≤ D (k + 1)
+'Gamma.Dense.Seed.force' depends on axioms: [propext, Classical.choice, Quot.sound]
+Gamma.Dense.finite_bound (D : ℕ → ℕ) (hD : Spec79.Reference D) (k : ℕ) (hk : 32 ≤ k) :
+  5 ^ Gamma.Dense.exponent k ≤ D (k + 1)
+'Gamma.Dense.finite_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+Gamma.Dense.protectedRate_positive_gains (k : ℕ) (hk : 32 ≤ k) :
+  Gamma.Dense.protectedRate k =
+    sSup {x | ∃ H, 0 < H ∧ Gamma.Dense.Seed k (Gamma.Dense.face k) H ∧ x = Real.logb 2 ↑H / (↑k * 2 ^ k)}
+'Gamma.Dense.protectedRate_positive_gains' depends on axioms: [propext, Classical.choice, Quot.sound]
+Gamma.Dense.protected_lift {j H : ℕ} (hj : 32 ≤ j) (seed : Gamma.Dense.Seed j (Gamma.Dense.face j) H) (k : ℕ)
+  (lo : j * j ≤ k) : ∃ N, Gamma.Dense.Seed k (Gamma.Dense.face k) (H ^ N) ∧ (k + 10) * 2 ^ k ≤ (j + 10) * 2 ^ j * N
+'Gamma.Dense.protected_lift' depends on axioms: [propext, Classical.choice, Quot.sound]
+Gamma.Dense.adjustedRate_lift {j k : ℕ} (hj : 32 ≤ j) (lo : j * j ≤ k) :
+  Gamma.Dense.adjustedRate j ≤ Gamma.Dense.adjustedRate k
+'Gamma.Dense.adjustedRate_lift' depends on axioms: [propext, Classical.choice, Quot.sound]
+Gamma.Dense.adjustedRate_tendsto :
+  Filter.Tendsto Gamma.Dense.adjustedRate Filter.atTop (nhds Gamma.Dense.protectedConstant)
+'Gamma.Dense.adjustedRate_tendsto' depends on axioms: [propext, Classical.choice, Quot.sound]
+Gamma.Dense.protectedRate_tendsto :
+  Filter.Tendsto Gamma.Dense.protectedRate Filter.atTop (nhds Gamma.Dense.protectedConstant)
+'Gamma.Dense.protectedRate_tendsto' depends on axioms: [propext, Classical.choice, Quot.sound]
+Gamma.Dense.protectedConstant_lower : 1 / 879 ≤ Gamma.Dense.protectedConstant
+'Gamma.Dense.protectedConstant_lower' depends on axioms: [propext, Classical.choice, Quot.sound]
+Gamma.Dense.protectedConstant_upper : Gamma.Dense.protectedConstant ≤ Real.logb 2 (4 / 3) / 4
+'Gamma.Dense.protectedConstant_upper' depends on axioms: [propext, Classical.choice, Quot.sound]
+Gamma.Dense.protected_limit_exists :
+  ∃ c, 3 / 5300 ≤ c ∧ c ≤ Real.logb 2 (4 / 3) / 4 ∧ Filter.Tendsto Gamma.Dense.protectedRate Filter.atTop (nhds c)
+'Gamma.Dense.protected_limit_exists' depends on axioms: [propext, Classical.choice, Quot.sound]
+Gamma.Dense.protected_chi_cube (ε : ℝ) :
+  0 < ε →
+    ∀ᶠ (k : ℕ) in Filter.atTop,
+      Gamma.Dense.protectedConstant - ε ≤ Real.logb 2 (GammaCorollaries.chi_cube k) / (↑k * 2 ^ k)
+'Gamma.Dense.protected_chi_cube' depends on axioms: [propext, Classical.choice, Quot.sound]
+Gamma.Dense.protected_kappaW_star (ε : ℝ) :
+  0 < ε →
+    ∀ᶠ (k : ℕ) in Filter.atTop,
+      Gamma.Dense.protectedConstant - ε ≤ Real.logb 2 (GammaCorollaries.kappaW_star k) / (↑k * 2 ^ k)
+'Gamma.Dense.protected_kappaW_star' depends on axioms: [propext, Classical.choice, Quot.sound]
+Gamma.Dense.protected_minDegCap (ε : ℝ) :
+  0 < ε →
+    ∀ᶠ (k : ℕ) in Filter.atTop,
+      Gamma.Dense.protectedConstant / 2 - ε ≤ Real.logb 2 ↑(Fiber75.minDegCap k) / (↑k * 2 ^ k)
+'Gamma.Dense.protected_minDegCap' depends on axioms: [propext, Classical.choice, Quot.sound]
+Gamma.Dense.rate_liminfs {s : ℕ → ℕ} {c : ℝ}
+  (h : Filter.Tendsto (fun k => Gamma.Dense.rateAt k (s k)) Filter.atTop (nhds c)) :
+  c ≤ Filter.liminf (fun k => Real.logb 2 (GammaCorollaries.chi_cube k) / (↑k * 2 ^ k)) Filter.atTop ∧
+    c ≤ Filter.liminf (fun k => Real.logb 2 (GammaCorollaries.kappaW_star k) / (↑k * 2 ^ k)) Filter.atTop ∧
+      c / 2 ≤ Filter.liminf (fun k => Real.logb 2 ↑(Fiber75.minDegCap k) / (↑k * 2 ^ k)) Filter.atTop
+'Gamma.Dense.rate_liminfs' depends on axioms: [propext, Classical.choice, Quot.sound]
+Gamma.Dense.sublinear_lift {j H r : ℕ} (hj : 32 ≤ j) (hr : 0 < r) (hu : r ≤ j / 4) (seed : Gamma.Dense.Seed j (r + 3) H)
+  (k : ℕ) (lo : j * j ≤ k) :
+  ∃ N, Gamma.Dense.Seed k (k / j + 3) (H ^ N) ∧ (2 ^ r - 1) * ((k + 10) * 2 ^ k) ≤ 2 ^ r * ((j + 10) * 2 ^ j * N)
+'Gamma.Dense.sublinear_lift' depends on axioms: [propext, Classical.choice, Quot.sound]
+Gamma.Dense.schedule_comparison {s t : ℕ → ℕ} (hs : Filter.Tendsto s Filter.atTop Filter.atTop)
+  (ht : Filter.Tendsto (fun k => ↑(t k) / ↑k) Filter.atTop (nhds 0)) :
+  Filter.limsup (Gamma.Dense.scheduleRate s) Filter.atTop ≤ Filter.liminf (Gamma.Dense.scheduleRate t) Filter.atTop
+'Gamma.Dense.schedule_comparison' depends on axioms: [propext, Classical.choice, Quot.sound]
+Gamma.Dense.sublinear_tendsto {s : ℕ → ℕ} (hs : Filter.Tendsto s Filter.atTop Filter.atTop)
+  (ht : Filter.Tendsto (fun k => ↑(s k) / ↑k) Filter.atTop (nhds 0)) :
+  Filter.Tendsto (Gamma.Dense.scheduleRate s) Filter.atTop
+    (nhds (Filter.liminf (Gamma.Dense.scheduleRate s) Filter.atTop))
+'Gamma.Dense.sublinear_tendsto' depends on axioms: [propext, Classical.choice, Quot.sound]
+Gamma.Dense.sublinear_same_limit {s t : ℕ → ℕ} (hs : Filter.Tendsto s Filter.atTop Filter.atTop)
+  (hs' : Filter.Tendsto (fun k => ↑(s k) / ↑k) Filter.atTop (nhds 0)) (ht : Filter.Tendsto t Filter.atTop Filter.atTop)
+  (ht' : Filter.Tendsto (fun k => ↑(t k) / ↑k) Filter.atTop (nhds 0)) :
+  Filter.liminf (Gamma.Dense.scheduleRate s) Filter.atTop = Filter.liminf (Gamma.Dense.scheduleRate t) Filter.atTop
+'Gamma.Dense.sublinear_same_limit' depends on axioms: [propext, Classical.choice, Quot.sound]
+Gamma.Dense.protectedConstant_le_sublinear {t : ℕ → ℕ}
+  (ht : Filter.Tendsto (fun k => ↑(t k) / ↑k) Filter.atTop (nhds 0)) :
+  Gamma.Dense.protectedConstant ≤ Filter.liminf (Gamma.Dense.scheduleRate t) Filter.atTop
+'Gamma.Dense.protectedConstant_le_sublinear' depends on axioms: [propext, Classical.choice, Quot.sound]
+Gamma.Dense.sqrt_schedule_optimal :
+  ∃ c,
+    Gamma.Dense.protectedConstant ≤ c ∧
+      Filter.Tendsto (Gamma.Dense.scheduleRate Nat.sqrt) Filter.atTop (nhds c) ∧
+        ∀ (s : ℕ → ℕ),
+          Filter.Tendsto s Filter.atTop Filter.atTop → Filter.limsup (Gamma.Dense.scheduleRate s) Filter.atTop ≤ c
+'Gamma.Dense.sqrt_schedule_optimal' depends on axioms: [propext, Classical.choice, Quot.sound]
+Gamma.Dense.full_seed (k H : ℕ) (hk : 0 < k) (hh : H ≤ 1) : Gamma.Dense.Seed k k H
+'Gamma.Dense.full_seed' depends on axioms: [propext, Classical.choice, Quot.sound]
+Gamma.Dense.full_zero_seed (k : ℕ) (hk : 0 < k) : Gamma.Dense.Seed k k 0
+'Gamma.Dense.full_zero_seed' depends on axioms: [propext, Classical.choice, Quot.sound]
+Gamma.Dense.Seed.full_gain {k H : ℕ} (seed : Gamma.Dense.Seed k k H) : H ≤ 1
+'Gamma.Dense.Seed.full_gain' depends on axioms: [propext, Classical.choice, Quot.sound]
+Gamma.Dense.full_rate_zero (k : ℕ) : Gamma.Dense.rateAt k k = 0
+'Gamma.Dense.full_rate_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+Gamma.Dense.linear_lower_counterexample :
+  ∃ s, (∀ (k : ℕ), k ≤ 4 * s k ∧ s k ≤ k) ∧ ¬∃ c, Filter.Tendsto (Gamma.Dense.scheduleRate s) Filter.atTop (nhds c)
+'Gamma.Dense.linear_lower_counterexample' depends on axioms: [propext, Classical.choice, Quot.sound]
+Bridge79.reference : Spec79.Reference Fiber75.minDegCap
+'Bridge79.reference' depends on axioms: [propext, Classical.choice, Quot.sound]
+SmithMarkov.degree_bound (D : ℕ → ℕ) (hD : Spec79.Reference D) (n : ℕ) :
+  2 * D (n + 1) ≤ 2 ^ (n + 1) * ((3 ^ (n + 1) - (2 ^ (n + 1) - 1)) * SmithMarkov.cap (n + 1))
+'SmithMarkov.degree_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+SmithMarkov.upper_rate (D : ℕ → ℕ) (hD : Spec79.Reference D) :
+  Filter.limsup (fun k => ↑(Real.logb 2 ↑(D k) / (↑k * 2 ^ k))) Filter.atTop ≤ ↑(Real.logb 2 (4 / 3) / 4)
+'SmithMarkov.upper_rate' depends on axioms: [propext, Classical.choice, Quot.sound]
+Gamma.minDegCap_theta : (fun k => Real.logb 2 ↑(Fiber75.minDegCap k)) =Θ[Filter.atTop] fun k => ↑k * 2 ^ k
+'Gamma.minDegCap_theta' depends on axioms: [propext, Classical.choice, Quot.sound]
+Gamma.theta_order (D : ℕ → ℕ) (hD : Spec79.Reference D) :
+  (fun k => Real.logb 2 ↑(D k)) =Θ[Filter.atTop] fun k => ↑k * 2 ^ k
+'Gamma.theta_order' depends on axioms: [propext, Classical.choice, Quot.sound]
+Gamma.Integral.integral_inverse {α β : Type} [Fintype α] [DecidableEq α] [DecidableEq β] (n : ℕ) (R : Matrix α β ℤ)
+  (L : Matrix β α ℤ) (inv : L * R = 1) : Gamma.Integral.power n L * Gamma.Integral.power n R = 1
+'Gamma.Integral.integral_inverse' depends on axioms: [propext, Classical.choice, Quot.sound]
+Gamma.Integral.end_mark {α : Type} [Fintype α] [DecidableEq α] (M : Matrix α α ℤ) (m a b : α) (y : α → ℤ)
+  (start : M m = Pi.single a 1) (unit : |M.det| = 1) (sol : M.mulVec y = Pi.single m 1) :
+  have N := M.updateRow m (Pi.single b 1);
+  |N.det| = |y b| ∧ (Finset.univ.gcd fun j => N.adjugate j m) = 1
+'Gamma.Integral.end_mark' depends on axioms: [propext, Classical.choice, Quot.sound]
+Gamma.Dense.FourCheck.unit_det : Matrix.det Gamma.Dense.FourCheck.square = 1
+'Gamma.Dense.FourCheck.unit_det' depends on axioms: [propext, Classical.choice, Quot.sound]
+Gamma.Dense.FourCheck.signed_minors (j : Fin 16) :
+  (-1) ^ ↑j * (Gamma.Dense.FourCheck.rectangular.submatrix id j.succAbove).det = Gamma.Dense.cofs j
+'Gamma.Dense.FourCheck.signed_minors' depends on axioms: [propext, Classical.choice, Quot.sound]
+ExternalEight.eight_seed (k : ℕ) (hk : 32 ≤ k) :
+  ∃ e, Gamma.Dense.Seed k (Gamma.Dense.face k) (8 ^ e) ∧ (k + 10) * 2 ^ k ≤ 5300 * e
+'ExternalEight.eight_seed' depends on axioms: [propext, Classical.choice, Quot.sound]
+ExternalEight.interval (m : ℕ) (hm : 33 ≤ m) :
+  3 / 10600 ≤ Real.logb 2 ↑(Fiber75.minDegCap m) / (↑m * 2 ^ m) ∧
+    Real.logb 2 ↑(Fiber75.minDegCap m) / (↑m * 2 ^ m) ≤ Real.logb 2 (4 / 3) / 4 + Real.logb 2 6 / 2 ^ m
+'ExternalEight.interval' depends on axioms: [propext, Classical.choice, Quot.sound]
+ExternalEight.direct_basis (k : ℕ) (hk : 32 ≤ k) :
+  (∃ M, Spec79.basis M) ∧
+    ∀ (M : Finset (Spec79.Table (k + 1))),
+      Spec79.basis M → ∃ x ∈ M, 3 * (↑k + 1) * 2 ^ (k + 1) / 10600 ≤ Real.logb 2 ↑(Spec79.degree x)
+'ExternalEight.direct_basis' depends on axioms: [propext, Classical.choice, Quot.sound]

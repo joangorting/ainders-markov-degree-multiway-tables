@@ -1,0 +1,16 @@
+[check_seed7.py]
+PASS. Seed gain 4251286, face dimension 5, determinants +1 and -4251286.
+Dimension 363, protected face 148, adjusted rate above 1/99.
+Exact rational certificate 94980441908363773048019598088467069791567643354470147085249/9365435789196927699642997819425838292824714323140339493240832
+
+[pointwise.py]
+PASS: 94 compressed comparisons, 1568 dimensions, tail input and both crossings.
+
+[small.py]
+PASS b=3 q=4 j=10 r=d=n=1 k=12 variables 531441
+zero equations 531440 singleton pins 531293 block rows 90 prefix rows 12 wire rows 45
+15x15 block determinants [-1, -1, -1, -1, -1, -1] absolute anchored determinant 1
+input 1 exit -262144 absolute gain 262144
+clean face size 2187 occupied sites 2
+lifted support 105992 max abs 295415 L1 2998124568 all 12 marginal tables zero
+

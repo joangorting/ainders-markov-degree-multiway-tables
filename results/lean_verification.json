@@ -1,0 +1,1368 @@
+{
+  "allowed_axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "census": {
+    "CensusAdd": {
+      "constants": 224,
+      "modules": 8
+    },
+    "CensusG": {
+      "constants": 743,
+      "modules": 27
+    },
+    "CensusT": {
+      "constants": 1429,
+      "modules": 50
+    }
+  },
+  "compiled": 90,
+  "compiler": "lean -j2 -DwarningAsError=true",
+  "computational_checks": {
+    "check_seed7.py": {
+      "sha256": "be7b65ad1321d11efa78f88fc9b134f350fcd5237074407162546923e2fec2dc",
+      "status": "PASS"
+    },
+    "pointwise.py": {
+      "sha256": "18ad72a3ff81c8e84e7814accedbd84b4f5a99899664a0dbdd14a53c1c6ebc29",
+      "status": "PASS"
+    },
+    "small.py": {
+      "sha256": "dbcc2bfcd3076312fac776964133f91c69464e149498038be1b6bb38737d7e5b",
+      "status": "PASS"
+    }
+  },
+  "constants": 2396,
+  "dependencies": {
+    "Cli": "e92c9f15fdfacc8536f31cfb3b7ad26c3c8cd204",
+    "LeanSearchClient": "ddf04cf3949fa556442341e87d47f9f6e6074707",
+    "Qq": "6a489d9af5d0c47e5b259e2e8bcdfc1811b5a259",
+    "aesop": "355695d523e41d0554926416cba2a2b3544fbbc9",
+    "batteries": "f2effa3d803fda822b1f97b806c47cf2adfbcbc2",
+    "importGraph": "e928b72544873815af278d38681b31c0293588e3",
+    "mathlib": "d13f23b723b8a846827a245b89c10fc7d3f11612",
+    "plausible": "118aa17ee84656b8bd727fef7c458ee8c833385c",
+    "proofwidgets": "106ff4fafc74ef4ac99d81dbf3ab399118f497a5"
+  },
+  "forbidden_tokens": {
+    "files": 90,
+    "tokens": [
+      "sorry",
+      "sorryAx",
+      "admit",
+      "axiom",
+      "native_decide",
+      "unsafe",
+      "implemented_by",
+      "extern",
+      "partial",
+      "csimp"
+    ],
+    "violations": 0
+  },
+  "fresh_replays": {
+    "GammaCorollaries": "PASS",
+    "GammaSchedules": "PASS",
+    "GammaUnified": "PASS",
+    "QMain": "PASS",
+    "SevenResults": "PASS"
+  },
+  "headline_axioms": {
+    "Blind.D_eq": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Blind.binary": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Blind.ternary_cube": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Blind.theta": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Blind.theta_ge_two": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Blind.theta_two": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Bridge79.reference": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "ExternalEight.direct_basis": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "ExternalEight.eight_seed": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "ExternalEight.interval": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Gamma.Dense.FourCheck.signed_minors": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Gamma.Dense.FourCheck.unit_det": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Gamma.Dense.Seed.force": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Gamma.Dense.Seed.full_gain": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Gamma.Dense.Seven.witness": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Gamma.Dense.SevenBounds.asymptotic": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Gamma.Dense.SevenBounds.lower": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Gamma.Dense.SevenBounds.middle": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Gamma.Dense.SevenBounds.pointwise": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Gamma.Dense.SevenBounds.rate363": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Gamma.Dense.adjustedRate_lift": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Gamma.Dense.adjustedRate_tendsto": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Gamma.Dense.finite_bound": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Gamma.Dense.full_rate_zero": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Gamma.Dense.full_seed": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Gamma.Dense.full_zero_seed": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Gamma.Dense.linear_lower_counterexample": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Gamma.Dense.protectedConstant_le_sublinear": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Gamma.Dense.protectedConstant_lower": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Gamma.Dense.protectedConstant_upper": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Gamma.Dense.protectedRate_positive_gains": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Gamma.Dense.protectedRate_tendsto": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Gamma.Dense.protected_chi_cube": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Gamma.Dense.protected_kappaW_star": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Gamma.Dense.protected_lift": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Gamma.Dense.protected_limit_exists": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Gamma.Dense.protected_minDegCap": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Gamma.Dense.rate_liminfs": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Gamma.Dense.schedule_comparison": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Gamma.Dense.sqrt_schedule_optimal": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Gamma.Dense.step": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Gamma.Dense.sublinear_lift": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Gamma.Dense.sublinear_same_limit": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Gamma.Dense.sublinear_tendsto": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Gamma.Integral.end_mark": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Gamma.Integral.integral_inverse": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Gamma.minDegCap_theta": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Gamma.theta_order": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "GammaCompatibility.basis_ternary": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "GammaCompatibility.caps_ternary": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "GammaCompatibility.certificate_seven": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "GammaCompatibility.degree_ternary": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "GammaCompatibility.fixed_alphabets": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "GammaCompatibility.liminf_seven": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "GammaCompatibility.matrix_seven": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "GammaCompatibility.pointwise_seven": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "GammaCorollaries.chi_attained": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "GammaCorollaries.chi_attained_rat": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "GammaCorollaries.chi_cube_interval": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "GammaCorollaries.chi_cube_log_bounds": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "GammaCorollaries.chi_cube_theta": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "GammaCorollaries.kappaW_eq_chi_cube": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "GammaCorollaries.kappaW_star_eq_chi_cube": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "GammaCorollaries.kappaW_star_eq_kappaW": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "GammaCorollaries.kappaW_star_interval": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "GammaCorollaries.kappaW_star_log_bounds": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "GammaCorollaries.kappaW_star_theta": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "GammaCorollaries.seed_inverse": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "GammaQ.basis_iff": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "GammaQ.box_transfer": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "GammaQ.degree_bound": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "GammaQ.degree_growth": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "GammaQ.dense": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "GammaQ.direct_basis_q": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "GammaQ.exact_chain": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "GammaQ.exists_deg_cap": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "GammaQ.four_thirteen": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "GammaQ.hadamard": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "GammaQ.hadamard_sq": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "GammaQ.log_lower_of_cap": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "GammaQ.log_upper": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "GammaQ.minDegCap_q_lower": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "GammaQ.minDegCap_q_lower_all": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "GammaQ.minDegCap_q_theta": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "GammaQ.minDegCap_q_upper": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "GammaQ.reference": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "GammaQ.review_bound": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "GammaQ.six_pairs": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "GammaQ.uniform_witness": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "GammaQ.upper_order": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "SmithMarkov.degree_bound": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "SmithMarkov.upper_rate": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ]
+  },
+  "in_source_axiom_reports": 425,
+  "lean": "4.34.1",
+  "lean_commit": "5045d0056413266e57c625dcd7c365b10e377c52",
+  "modules": {
+    "Ax": {
+      "axiom_reports": 10,
+      "compile": "PASS",
+      "replay": "PASS",
+      "sha256": "1724e1ff1f8041db63ee24e38f1c2c4ffae1b8f88df88330ee16e178a7cb10f5",
+      "source": "audit/Ax.lean"
+    },
+    "Blind": {
+      "axiom_reports": 4,
+      "compile": "PASS",
+      "constants": 29,
+      "layer": 7,
+      "replay": "PASS",
+      "sha256": "087f40115172e305326e96c87a585ce52dc964355b7514db86ab0ce5a74073b9",
+      "source": "lean/Blind.lean"
+    },
+    "Bridge79": {
+      "axiom_reports": 10,
+      "compile": "PASS",
+      "constants": 18,
+      "layer": 1,
+      "replay": "PASS",
+      "sha256": "d1681ca4ef29d6d823f5fa8a2931fbef17824bff7f5ceebb4e067f3f9cc451fe",
+      "source": "lean/Bridge79.lean"
+    },
+    "CensusAdd": {
+      "axiom_reports": 0,
+      "compile": "PASS",
+      "replay": "PASS",
+      "sha256": "d5f6c1792af134387f8b22cc82e1031e6bab1c91887943ef6811925bba4530e7",
+      "source": "audit/CensusAdd.lean"
+    },
+    "CensusG": {
+      "axiom_reports": 0,
+      "compile": "PASS",
+      "replay": "PASS",
+      "sha256": "fa110bcd613a3875b81fbce6dd103a8b40d7fbe77097ee69937d15c3fd4b93ff",
+      "source": "audit/CensusG.lean"
+    },
+    "CensusT": {
+      "axiom_reports": 0,
+      "compile": "PASS",
+      "replay": "PASS",
+      "sha256": "af1ec353bbbb1c543d290dcf0b764ea0207ed89f26a08cf8a9b9c1d31c0205e7",
+      "source": "audit/CensusT.lean"
+    },
+    "CircuitTransfer": {
+      "axiom_reports": 26,
+      "compile": "PASS",
+      "constants": 83,
+      "layer": 1,
+      "replay": "PASS",
+      "sha256": "974cf34243652581ba114a0a0530f3ab23fb176462107d4aed39804a0c507e91",
+      "source": "lean/CircuitTransfer.lean"
+    },
+    "Coprime": {
+      "axiom_reports": 4,
+      "compile": "PASS",
+      "constants": 6,
+      "layer": 1,
+      "replay": "PASS",
+      "sha256": "601e97eae6fa01aa23953a4b3d59aa944e2899b81d00cc0c040e5d5386e7a2c1",
+      "source": "lean/Coprime.lean"
+    },
+    "Forced202": {
+      "axiom_reports": 11,
+      "compile": "PASS",
+      "constants": 15,
+      "layer": 1,
+      "replay": "PASS",
+      "sha256": "a7b5634245a815dabff361695c360fc9013a2fbdeedb513c80ee69fe0aa53bd7",
+      "source": "lean/Forced202.lean"
+    },
+    "GammaBulk": {
+      "axiom_reports": 0,
+      "compile": "PASS",
+      "constants": 9,
+      "layer": 2,
+      "replay": "PASS",
+      "sha256": "8f8a4f4a386ded4bf24a0eb7bae656ff53dd964cc2b6d074249f9e3f8ac42526",
+      "source": "lean/GammaBulk.lean"
+    },
+    "GammaCompatibility": {
+      "axiom_reports": 3,
+      "compile": "PASS",
+      "constants": 3,
+      "layer": 7,
+      "replay": "PASS",
+      "sha256": "4d2b5fbff0ef6ce303a1f515a289a77686c43d70258c9c42e8216ecdaec9e8af",
+      "source": "lean/GammaCompatibility.lean"
+    },
+    "GammaCore": {
+      "axiom_reports": 0,
+      "compile": "PASS",
+      "constants": 29,
+      "layer": 2,
+      "replay": "PASS",
+      "sha256": "5179677d2ddf4561e533b7d1e0908c97cf0b54745dae008e6d5e3d26ac400565",
+      "source": "lean/GammaCore.lean"
+    },
+    "GammaCorollaries": {
+      "axiom_reports": 98,
+      "compile": "PASS",
+      "constants": 131,
+      "layer": 4,
+      "replay": "PASS",
+      "sha256": "a52fcd95170383790d2c65208148e068878f0460657be1272a7ef78c2f3aa723",
+      "source": "lean/GammaCorollaries.lean"
+    },
+    "GammaDenseChain": {
+      "axiom_reports": 0,
+      "compile": "PASS",
+      "constants": 7,
+      "layer": 2,
+      "replay": "PASS",
+      "sha256": "9868f49c2b638026c28f7bdd9751bc415e7c2164e4b2f5dc8e759736d0940c4c",
+      "source": "lean/GammaDenseChain.lean"
+    },
+    "GammaDenseCofactors": {
+      "axiom_reports": 2,
+      "compile": "PASS",
+      "constants": 72,
+      "layer": 2,
+      "replay": "PASS",
+      "sha256": "bebdc68128145ce25db4e277fbc9f27eaa7301d7be7bea73dd73d209a6dbac6e",
+      "source": "lean/GammaDenseCofactors.lean"
+    },
+    "GammaDenseFour": {
+      "axiom_reports": 0,
+      "compile": "PASS",
+      "constants": 34,
+      "layer": 2,
+      "replay": "PASS",
+      "sha256": "5f6c1605e87c086fadfcd92adbe25e7ad01747bb53df3413b2cf67f235e4e9dc",
+      "source": "lean/GammaDenseFour.lean"
+    },
+    "GammaDenseFrame": {
+      "axiom_reports": 0,
+      "compile": "PASS",
+      "constants": 51,
+      "layer": 2,
+      "replay": "PASS",
+      "sha256": "4fa636c593274bb3b61b45ce842def733855fc4d5e9464fc7b91ccd5dfbbe4f2",
+      "source": "lean/GammaDenseFrame.lean"
+    },
+    "GammaDenseInterp": {
+      "axiom_reports": 0,
+      "compile": "PASS",
+      "constants": 4,
+      "layer": 2,
+      "replay": "PASS",
+      "sha256": "623ec20a2b760c47618924da0a6cc3167f3a559df4e611b9d1a28d206c3cfd1c",
+      "source": "lean/GammaDenseInterp.lean"
+    },
+    "GammaDenseLabels": {
+      "axiom_reports": 0,
+      "compile": "PASS",
+      "constants": 36,
+      "layer": 2,
+      "replay": "PASS",
+      "sha256": "bcee66e18457a6d6622e2dce2e4238a9f454eb1eafded7178e9ea71e8595a7fd",
+      "source": "lean/GammaDenseLabels.lean"
+    },
+    "GammaDenseLinks": {
+      "axiom_reports": 0,
+      "compile": "PASS",
+      "constants": 29,
+      "layer": 2,
+      "replay": "PASS",
+      "sha256": "a04bc6c161968eba1853b5eb6caafdf440ffb46449f6c1f0ce78618b2dc9b68f",
+      "source": "lean/GammaDenseLinks.lean"
+    },
+    "GammaDensePaint": {
+      "axiom_reports": 0,
+      "compile": "PASS",
+      "constants": 9,
+      "layer": 2,
+      "replay": "PASS",
+      "sha256": "da2c784f1f2ad93464dd9b2f69884c2b159461d9310ab669f1bdec0e40bd0485",
+      "source": "lean/GammaDensePaint.lean"
+    },
+    "GammaDensePath": {
+      "axiom_reports": 0,
+      "compile": "PASS",
+      "constants": 35,
+      "layer": 2,
+      "replay": "PASS",
+      "sha256": "bbb82152875a968af390a5049b3a60b32d1e33cd06bb0e98c37ef3981b31d3ab",
+      "source": "lean/GammaDensePath.lean"
+    },
+    "GammaDensePrefix": {
+      "axiom_reports": 0,
+      "compile": "PASS",
+      "constants": 23,
+      "layer": 2,
+      "replay": "PASS",
+      "sha256": "0ad718e68af0de4d8e033af256dccda33fc41ad0e4440fb93be402fef6964294",
+      "source": "lean/GammaDensePrefix.lean"
+    },
+    "GammaDenseSeed": {
+      "axiom_reports": 0,
+      "compile": "PASS",
+      "constants": 13,
+      "layer": 2,
+      "replay": "PASS",
+      "sha256": "256a35b3ba0ca3d767baab3a7f7494141db8c1805f2bf96e8eaa22c7a3130960",
+      "source": "lean/GammaDenseSeed.lean"
+    },
+    "GammaDenseStep": {
+      "axiom_reports": 0,
+      "compile": "PASS",
+      "constants": 25,
+      "layer": 2,
+      "replay": "PASS",
+      "sha256": "a66825f08d63b5a7e8e39a387a1f05728575c17b893b6b7ee89d84161f95e1b3",
+      "source": "lean/GammaDenseStep.lean"
+    },
+    "GammaDenseWire": {
+      "axiom_reports": 0,
+      "compile": "PASS",
+      "constants": 16,
+      "layer": 2,
+      "replay": "PASS",
+      "sha256": "c4fa98211867db847971545797c180de2f34d63718337cbdfda4e9fb77579623",
+      "source": "lean/GammaDenseWire.lean"
+    },
+    "GammaEight": {
+      "axiom_reports": 1,
+      "compile": "PASS",
+      "constants": 34,
+      "layer": 3,
+      "replay": "PASS",
+      "sha256": "2bcc5235ea26e45d4c696c26b0a6ec0f3ebd29b7250897790679893c022a7c4e",
+      "source": "lean/GammaEight.lean"
+    },
+    "GammaEightBound": {
+      "axiom_reports": 3,
+      "compile": "PASS",
+      "constants": 32,
+      "layer": 3,
+      "replay": "PASS",
+      "sha256": "2b3103c0e0d121cc0058257694c86b64b2479427f0115eac2f988f5cfcf32de0",
+      "source": "lean/GammaEightBound.lean"
+    },
+    "GammaGrowth": {
+      "axiom_reports": 4,
+      "compile": "PASS",
+      "constants": 8,
+      "layer": 2,
+      "replay": "PASS",
+      "sha256": "e8e716ff300ada06c9c7cd2e84dcac854d1f5510e5b6fdf8bd7eb96f6b82b013",
+      "source": "lean/GammaGrowth.lean"
+    },
+    "GammaImproved": {
+      "axiom_reports": 3,
+      "compile": "PASS",
+      "constants": 20,
+      "layer": 3,
+      "replay": "PASS",
+      "sha256": "7721fe7769fbe710fc15e5a9c25d68b8fb07e47cc51d7b0bc878461021aa0718",
+      "source": "lean/GammaImproved.lean"
+    },
+    "GammaIntegral": {
+      "axiom_reports": 2,
+      "compile": "PASS",
+      "constants": 6,
+      "layer": 2,
+      "replay": "PASS",
+      "sha256": "c948c095707b45fa213b4e9486cd57919e6ea6507f065893affcdefa34c9be37",
+      "source": "lean/GammaIntegral.lean"
+    },
+    "GammaLimit": {
+      "axiom_reports": 10,
+      "compile": "PASS",
+      "constants": 110,
+      "layer": 5,
+      "replay": "PASS",
+      "sha256": "431b7a87dced15ae2d5753da1c50af12af806487cbee11e35b229c717a08d5e5",
+      "source": "lean/GammaLimit.lean"
+    },
+    "GammaMoment": {
+      "axiom_reports": 0,
+      "compile": "PASS",
+      "constants": 6,
+      "layer": 2,
+      "replay": "PASS",
+      "sha256": "312b4a6549148f6ce0b27cd310879180397af40a36e4592a9dfac14d55b8d9de",
+      "source": "lean/GammaMoment.lean"
+    },
+    "GammaOrder": {
+      "axiom_reports": 2,
+      "compile": "PASS",
+      "constants": 2,
+      "layer": 2,
+      "replay": "PASS",
+      "sha256": "186261c9628b77d361eafce757d00c88b0a94a2683358aaf32ae0622a3878e5e",
+      "source": "lean/GammaOrder.lean"
+    },
+    "GammaPack": {
+      "axiom_reports": 0,
+      "compile": "PASS",
+      "constants": 30,
+      "layer": 2,
+      "replay": "PASS",
+      "sha256": "e66e2e85e11d3d78ca9fd32d8c4818ec2614505d15af3771f8708f575b7c9b64",
+      "source": "lean/GammaPack.lean"
+    },
+    "GammaPath": {
+      "axiom_reports": 0,
+      "compile": "PASS",
+      "constants": 8,
+      "layer": 2,
+      "replay": "PASS",
+      "sha256": "ffa62e2662380e0477841e3801937e98c4744932bbac7f8e6cb3da241f39e644",
+      "source": "lean/GammaPath.lean"
+    },
+    "GammaRecurrence": {
+      "axiom_reports": 2,
+      "compile": "PASS",
+      "constants": 41,
+      "layer": 2,
+      "replay": "PASS",
+      "sha256": "1f24ba9f2b63b1b43bce0922dc8a2058cef845e678fda21ff83f67df98bbc41d",
+      "source": "lean/GammaRecurrence.lean"
+    },
+    "GammaSchedules": {
+      "axiom_reports": 10,
+      "compile": "PASS",
+      "constants": 55,
+      "layer": 5,
+      "replay": "PASS",
+      "sha256": "1fef6a7a73f376a4bb9b264a4ab588c276542bf6d65ac5ea98f417240238e5d8",
+      "source": "lean/GammaSchedules.lean"
+    },
+    "GammaSeed": {
+      "axiom_reports": 0,
+      "compile": "PASS",
+      "constants": 7,
+      "layer": 2,
+      "replay": "PASS",
+      "sha256": "4c11ea3f3b2ab9b09a0f433618a1618a69d55f8b50ee71ca18259b291d2e1164",
+      "source": "lean/GammaSeed.lean"
+    },
+    "GammaSerialize": {
+      "axiom_reports": 0,
+      "compile": "PASS",
+      "constants": 12,
+      "layer": 2,
+      "replay": "PASS",
+      "sha256": "3bb21e087985bb00b50a0b49a39c33b702b7bce25e375379ce6bba2c813dc2f3",
+      "source": "lean/GammaSerialize.lean"
+    },
+    "GammaSharper": {
+      "axiom_reports": 3,
+      "compile": "PASS",
+      "constants": 40,
+      "layer": 3,
+      "replay": "PASS",
+      "sha256": "5e984ccb6d9402c9fdd338f6f835571a6eb3e6f5ced749917915208b0937574d",
+      "source": "lean/GammaSharper.lean"
+    },
+    "GammaTensor": {
+      "axiom_reports": 0,
+      "compile": "PASS",
+      "constants": 25,
+      "layer": 2,
+      "replay": "PASS",
+      "sha256": "d8814c80bf4da7bae292a31eb741cb9a8a47593109152a0c0a60d305b998a540",
+      "source": "lean/GammaTensor.lean"
+    },
+    "GammaTheta": {
+      "axiom_reports": 4,
+      "compile": "PASS",
+      "constants": 8,
+      "layer": 2,
+      "replay": "PASS",
+      "sha256": "87a25f0c44fda1f5a46c12ceca705faa87d16acf96362ec228d08cb32eaa195b",
+      "source": "lean/GammaTheta.lean"
+    },
+    "GammaUnified": {
+      "axiom_reports": 1,
+      "compile": "PASS",
+      "constants": 2,
+      "layer": 7,
+      "replay": "PASS",
+      "sha256": "d8673e27975e4c2cc453f5c4952a705fab3024edfcf8d1aa92dd733dbcfb7580",
+      "source": "lean/GammaUnified.lean"
+    },
+    "GammaWord": {
+      "axiom_reports": 0,
+      "compile": "PASS",
+      "constants": 27,
+      "layer": 2,
+      "replay": "PASS",
+      "sha256": "e35ee78ed0a5e2644f9f1526d0ac3f20eb8089ad436e3658721b2e54bda716ad",
+      "source": "lean/GammaWord.lean"
+    },
+    "Goal75": {
+      "axiom_reports": 15,
+      "compile": "PASS",
+      "constants": 16,
+      "layer": 1,
+      "replay": "PASS",
+      "sha256": "690c96354c18f1a1d20965704843adb275fdb6d838796374ca1787640acbe289",
+      "source": "lean/Goal75.lean"
+    },
+    "Growth": {
+      "axiom_reports": 9,
+      "compile": "PASS",
+      "constants": 18,
+      "layer": 1,
+      "replay": "PASS",
+      "sha256": "80ec308b23ac96c5be6d069a6ba8cb400821f8f7dceb0fcb5e47613fb7445457",
+      "source": "lean/Growth.lean"
+    },
+    "IntegralSmith": {
+      "axiom_reports": 6,
+      "compile": "PASS",
+      "constants": 13,
+      "layer": 1,
+      "replay": "PASS",
+      "sha256": "a7fc1597a06439f883b10e6e118d9bf1f51d73bbb918cd7d9b898cd36d881319",
+      "source": "lean/IntegralSmith.lean"
+    },
+    "Proof75": {
+      "axiom_reports": 18,
+      "compile": "PASS",
+      "constants": 34,
+      "layer": 1,
+      "replay": "PASS",
+      "sha256": "c7259adbdd08ded9ef1cd21ce57fa6f437a9713cea5834e3184f14da271a81f7",
+      "source": "lean/Proof75.lean"
+    },
+    "QAxis": {
+      "axiom_reports": 0,
+      "compile": "PASS",
+      "constants": 15,
+      "layer": 6,
+      "replay": "PASS",
+      "sha256": "67b7823d04789378a8830fc5ccc37830f41e89181743fb0714f0e3a6d71899be",
+      "source": "lean/QAxis.lean"
+    },
+    "QBinary": {
+      "axiom_reports": 1,
+      "compile": "PASS",
+      "constants": 19,
+      "layer": 6,
+      "replay": "PASS",
+      "sha256": "a403eb6e5a824fa4687c1e7402103859fee6f4815a50ab6477b37301dd139f07",
+      "source": "lean/QBinary.lean"
+    },
+    "QBoard": {
+      "axiom_reports": 0,
+      "compile": "PASS",
+      "constants": 34,
+      "layer": 6,
+      "replay": "PASS",
+      "sha256": "76040e2c86d08716779015aa0d71831be54a8ac8889a9d51c551ce192d77622c",
+      "source": "lean/QBoard.lean"
+    },
+    "QBridge": {
+      "axiom_reports": 1,
+      "compile": "PASS",
+      "constants": 8,
+      "layer": 6,
+      "replay": "PASS",
+      "sha256": "3a2d5b106df407c7ec39547f348a79835379a960b015c5121a44fc463e9c4b1c",
+      "source": "lean/QBridge.lean"
+    },
+    "QBulk": {
+      "axiom_reports": 1,
+      "compile": "PASS",
+      "constants": 43,
+      "layer": 6,
+      "replay": "PASS",
+      "sha256": "019d581ae3442bbe2f0f1888d27c6473cf965d41817856036a440e0f9ddfc3a2",
+      "source": "lean/QBulk.lean"
+    },
+    "QCertificate": {
+      "axiom_reports": 4,
+      "compile": "PASS",
+      "constants": 14,
+      "layer": 6,
+      "replay": "PASS",
+      "sha256": "b7847f007a4be6d0a1f118005da7b7603b99a16adf6b912991b94600726392bd",
+      "source": "lean/QCertificate.lean"
+    },
+    "QCircuit": {
+      "axiom_reports": 1,
+      "compile": "PASS",
+      "constants": 69,
+      "layer": 6,
+      "replay": "PASS",
+      "sha256": "772df8cb983dfd0f11b37a47c2114e5baa594bc14f4d24ea14bcd9366f8e0faf",
+      "source": "lean/QCircuit.lean"
+    },
+    "QExample": {
+      "axiom_reports": 3,
+      "compile": "PASS",
+      "constants": 4,
+      "layer": 6,
+      "replay": "PASS",
+      "sha256": "9bb9c89c99a46630630976709ff8b1228e530bb90b0ef8816c13be6da8026c8b",
+      "source": "lean/QExample.lean"
+    },
+    "QFrame": {
+      "axiom_reports": 0,
+      "compile": "PASS",
+      "constants": 51,
+      "layer": 6,
+      "replay": "PASS",
+      "sha256": "9efa0427fcbe2dd99ea2c5c225102abde51a37847c3aedd36454fc8576474b89",
+      "source": "lean/QFrame.lean"
+    },
+    "QLift": {
+      "axiom_reports": 2,
+      "compile": "PASS",
+      "constants": 37,
+      "layer": 6,
+      "replay": "PASS",
+      "sha256": "22d3d9aac659a1e64469014bcdae66f1ee022aaa5814cebd7058d81caac33906",
+      "source": "lean/QLift.lean"
+    },
+    "QLinks": {
+      "axiom_reports": 0,
+      "compile": "PASS",
+      "constants": 22,
+      "layer": 6,
+      "replay": "PASS",
+      "sha256": "feda22307c151719ae133c2d1e92e22a23d78eb0546368b45695dad96b2ca1ca",
+      "source": "lean/QLinks.lean"
+    },
+    "QLocal": {
+      "axiom_reports": 0,
+      "compile": "PASS",
+      "constants": 50,
+      "layer": 6,
+      "replay": "PASS",
+      "sha256": "86748c7d225be0259f96bd9a6230ce125fb7d4f8fa1ac073c03a2f8bb0be0ee3",
+      "source": "lean/QLocal.lean"
+    },
+    "QMain": {
+      "axiom_reports": 6,
+      "compile": "PASS",
+      "constants": 18,
+      "layer": 6,
+      "replay": "PASS",
+      "sha256": "dfb5dec56981c09402404aa47f79267b6b022beb74e619cfb699e846fc5460b5",
+      "source": "lean/QMain.lean"
+    },
+    "QPaint": {
+      "axiom_reports": 1,
+      "compile": "PASS",
+      "constants": 24,
+      "layer": 6,
+      "replay": "PASS",
+      "sha256": "a6741020f82828354221e3e5bab4c9204a6b0b1fcfd4fae6bf89f4b28e7ad297",
+      "source": "lean/QPaint.lean"
+    },
+    "QPath": {
+      "axiom_reports": 1,
+      "compile": "PASS",
+      "constants": 48,
+      "layer": 6,
+      "replay": "PASS",
+      "sha256": "6926506c377d84b621c73864e3d723141941de2c701d69c7c57b1b584926dbf7",
+      "source": "lean/QPath.lean"
+    },
+    "QRate": {
+      "axiom_reports": 6,
+      "compile": "PASS",
+      "constants": 59,
+      "layer": 6,
+      "replay": "PASS",
+      "sha256": "965727f3ff707625f16b8dee87ba7907243e975907ca08352cb74d5c131f0565",
+      "source": "lean/QRate.lean"
+    },
+    "QRouting": {
+      "axiom_reports": 2,
+      "compile": "PASS",
+      "constants": 17,
+      "layer": 6,
+      "replay": "PASS",
+      "sha256": "56a760696ef62e4819b6c11ab725cce880af0ecd4a367a196db6ea952edf3f3f",
+      "source": "lean/QRouting.lean"
+    },
+    "QRun": {
+      "axiom_reports": 0,
+      "compile": "PASS",
+      "constants": 21,
+      "layer": 6,
+      "replay": "PASS",
+      "sha256": "3ac5fc0c201fb8524ecb02052f58c2007f0348ab7eabbdab1968aae7a8cdc67a",
+      "source": "lean/QRun.lean"
+    },
+    "QSeed": {
+      "axiom_reports": 1,
+      "compile": "PASS",
+      "constants": 42,
+      "layer": 6,
+      "replay": "PASS",
+      "sha256": "59da4a98400c36eb65cf619d243fdf0366108ef5bcc2dadb442e75ea4d1fcbc1",
+      "source": "lean/QSeed.lean"
+    },
+    "QSlot": {
+      "axiom_reports": 1,
+      "compile": "PASS",
+      "constants": 8,
+      "layer": 6,
+      "replay": "PASS",
+      "sha256": "3b1c469bbf6f77eea02acebbd1cd6b42e20ae49ebc5f11abcfdec74dd8faecd3",
+      "source": "lean/QSlot.lean"
+    },
+    "QSpec": {
+      "axiom_reports": 3,
+      "compile": "PASS",
+      "constants": 28,
+      "layer": 6,
+      "replay": "PASS",
+      "sha256": "7e710b2403c25ef86167c15c88f29da57a8540245b8793c962dacbc7b0fa8298",
+      "source": "lean/QSpec.lean"
+    },
+    "QStep": {
+      "axiom_reports": 2,
+      "compile": "PASS",
+      "constants": 31,
+      "layer": 6,
+      "replay": "PASS",
+      "sha256": "1af2e9f55d1f0bc0cacab51674efc225fc3e0aa309d68118b3fbf16fa6b6a67e",
+      "source": "lean/QStep.lean"
+    },
+    "QTables": {
+      "axiom_reports": 0,
+      "compile": "PASS",
+      "constants": 35,
+      "layer": 6,
+      "replay": "PASS",
+      "sha256": "ee49e2d4efb7475fd2ea29ae00793e79b4d861d9571a76f145d5df2102e2bad6",
+      "source": "lean/QTables.lean"
+    },
+    "QTensor": {
+      "axiom_reports": 0,
+      "compile": "PASS",
+      "constants": 19,
+      "layer": 6,
+      "replay": "PASS",
+      "sha256": "608e8f05553da034a699542d962010de9e1040f020988ff90853f8e06dfeaa14",
+      "source": "lean/QTensor.lean"
+    },
+    "QTransfer": {
+      "axiom_reports": 2,
+      "compile": "PASS",
+      "constants": 5,
+      "layer": 6,
+      "replay": "PASS",
+      "sha256": "18c2c1162d029f13b717042bfca504872a1d14b0e3ca7a769437bf2c4577c9a5",
+      "source": "lean/QTransfer.lean"
+    },
+    "QUpper": {
+      "axiom_reports": 3,
+      "compile": "PASS",
+      "constants": 9,
+      "layer": 6,
+      "replay": "PASS",
+      "sha256": "321321e1bd080b5a2a68ad0f75225b78e2948885f49676c432e1ff80c55472ad",
+      "source": "lean/QUpper.lean"
+    },
+    "QWire": {
+      "axiom_reports": 1,
+      "compile": "PASS",
+      "constants": 13,
+      "layer": 6,
+      "replay": "PASS",
+      "sha256": "2f28cb00363f78bdfa07ab57c1f07e91bb9a838f659e561d82173efdc56dd682",
+      "source": "lean/QWire.lean"
+    },
+    "Rec": {
+      "axiom_reports": 0,
+      "compile": "PASS",
+      "replay": "PASS",
+      "sha256": "e8fe4e318cd52a57ba2c475c53e4a161df53036856a652eb9e318a66493201af",
+      "source": "audit/Rec.lean"
+    },
+    "ReviewGamma": {
+      "axiom_reports": 4,
+      "compile": "PASS",
+      "constants": 8,
+      "layer": 3,
+      "replay": "PASS",
+      "sha256": "fcce22aadae729cb14d32e5b3d023a2257cd5adeb0c78e2c913f9fc0d38bd424",
+      "source": "lean/ReviewGamma.lean"
+    },
+    "Seed117751": {
+      "axiom_reports": 14,
+      "compile": "PASS",
+      "constants": 20,
+      "layer": 1,
+      "replay": "PASS",
+      "sha256": "360ba2bac431cade9a757bcf80762451ea68fa3df9693a8757427b9f6077b86b",
+      "source": "lean/Seed117751.lean"
+    },
+    "Seed176": {
+      "axiom_reports": 13,
+      "compile": "PASS",
+      "constants": 19,
+      "layer": 1,
+      "replay": "PASS",
+      "sha256": "1053c61ea11f832a91b003459980e74a480b27843019298d5bcfffbcd47a7ca9",
+      "source": "lean/Seed176.lean"
+    },
+    "Seed75": {
+      "axiom_reports": 10,
+      "compile": "PASS",
+      "constants": 13,
+      "layer": 1,
+      "replay": "PASS",
+      "sha256": "4e9f0b411d1dbe8b47645c631b7053908800897031d85ade722a820b70626604",
+      "source": "lean/Seed75.lean"
+    },
+    "SeedSeven": {
+      "axiom_reports": 1,
+      "compile": "PASS",
+      "constants": 144,
+      "layer": 7,
+      "replay": "PASS",
+      "sha256": "acf27db21d337ed2efbc9a1cdcee7aa8c05ea883ae6a22c2440307db3b91a634",
+      "source": "lean/SeedSeven.lean"
+    },
+    "SevenBounds": {
+      "axiom_reports": 2,
+      "compile": "PASS",
+      "constants": 5,
+      "layer": 7,
+      "replay": "PASS",
+      "sha256": "c525e0f7b7c6349dbc3b274e001d4fdaa15a78d2b6d9c8af53b7db7f20fa1e26",
+      "source": "lean/SevenBounds.lean"
+    },
+    "SevenPointwise": {
+      "axiom_reports": 1,
+      "compile": "PASS",
+      "constants": 32,
+      "layer": 7,
+      "replay": "PASS",
+      "sha256": "8b38479d5cdd8e75a1eb5ac5cae23e1310f24c94181953fec2bd0ab2ec5f8b23",
+      "source": "lean/SevenPointwise.lean"
+    },
+    "SevenResults": {
+      "axiom_reports": 4,
+      "compile": "PASS",
+      "constants": 5,
+      "layer": 7,
+      "replay": "PASS",
+      "sha256": "ceef1edcb7d9ccd8e390cd59a5beabc2d099fc3edca8c9beb930eb1b1bdf84b5",
+      "source": "lean/SevenResults.lean"
+    },
+    "SharpStatement": {
+      "axiom_reports": 2,
+      "compile": "PASS",
+      "constants": 6,
+      "layer": 3,
+      "replay": "PASS",
+      "sha256": "91de2b9c5ea2da5d2f6dc9082b505f6c23ecb6d6425552a933164e3c22909ed4",
+      "source": "lean/SharpStatement.lean"
+    },
+    "SmithMarkovBounds": {
+      "axiom_reports": 18,
+      "compile": "PASS",
+      "constants": 42,
+      "layer": 1,
+      "replay": "PASS",
+      "sha256": "71c279661369ba1cda9feb19960c1a4bffaea208f033ffd0b23e8f4f858db564",
+      "source": "lean/SmithMarkovBounds.lean"
+    },
+    "Spec79": {
+      "axiom_reports": 10,
+      "compile": "PASS",
+      "constants": 10,
+      "layer": 1,
+      "replay": "PASS",
+      "sha256": "25ba13bd75b14ef680d6f0b09e7d7a2a30f58d987777f342ea320eca9f02fa6c",
+      "source": "lean/Spec79.lean"
+    },
+    "Two": {
+      "axiom_reports": 1,
+      "compile": "PASS",
+      "constants": 4,
+      "layer": 7,
+      "replay": "PASS",
+      "sha256": "ad6c0e37ce7ac559286b34c44e0bd28413ebc18cd43a1fe576b4680213dff398",
+      "source": "lean/Two.lean"
+    },
+    "UpperBound75": {
+      "axiom_reports": 42,
+      "compile": "PASS",
+      "constants": 114,
+      "layer": 1,
+      "replay": "PASS",
+      "sha256": "d5a0f4db0ce48bc585751e0ffad48c1ba33202f0b7bc606ed4d405d58ca8575e",
+      "source": "lean/UpperBound75.lean"
+    }
+  },
+  "other_inputs_sha256": "050fc16a08330c38ae5a49991c423b2bde33a5c15136f6ef281f3ebbc2114ec8",
+  "partial_helpers": {
+    "Gamma.Dense.exponent._unsafe_rec": {
+      "is_unsafe": false,
+      "users": [
+        "Gamma.Dense.exponent._unsafe_rec"
+      ]
+    },
+    "ReviewQ.exponent._unsafe_rec": {
+      "is_unsafe": false,
+      "users": [
+        "ReviewQ.exponent._unsafe_rec"
+      ]
+    }
+  },
+  "receipt_sha256": {
+    "computational_checks.txt": "93a22b116c92952bba2babccc2c05f5f4955b8497050529d9f6e8cbb79e36958",
+    "fresh_replays.txt": "6802cb6e412610b6e0f089e30e76b1e29af73e0dbedea74c3ddb21754e299e34",
+    "headlines.txt": "393bb7397195a7077ae45e74f959feb028ed96cbb075a6a889463190c4fbe6cf",
+    "sources_90.sha256": "80f562a84daf304eb7e25bdc6cd633dc8b663e0405d568ac35686819c2e45363"
+  },
+  "replay": "leanchecker -v",
+  "replayed": 90,
+  "source_hashes": {
+    "after": 90,
+    "before": 90,
+    "manifest_sha256": "80f562a84daf304eb7e25bdc6cd633dc8b663e0405d568ac35686819c2e45363"
+  },
+  "status": "PASS"
+}

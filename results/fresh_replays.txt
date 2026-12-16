@@ -1,0 +1,5 @@
+leanchecker --fresh GammaUnified	PASS	exit=0
+leanchecker --fresh SevenResults	PASS	exit=0
+leanchecker --fresh QMain	PASS	exit=0
+leanchecker --fresh GammaCorollaries	PASS	exit=0
+leanchecker --fresh GammaSchedules	PASS	exit=0
